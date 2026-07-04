@@ -1,0 +1,62 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+
+# ART/Dalvik VM files
+*.dex
+
+# Java/Kotlin class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+build/
+*/build/
+
+# Gradle
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+.navigation/
+captures/
+
+# Keystore files
+*.jks
+*.keystore
+*.pem
+
+# Log files
+*.log
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# Kotlin
+.kotlin/
+
+# Native build
+.cxx/
+.externalNativeBuild/
+
+# Google Services (opcional si contiene datos sensibles)
+# google-services.json
+
+# Firebase Crashlytics
+com_crashlytics_export_strings.xml
+
+# Profiling
+*.hprof
